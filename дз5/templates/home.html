@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+
+{% block title %}Главная{% endblock %}
+
+{% block content %}
+    <h1>Блог</h1>
+    <a href="{{ url_for('register') }}">Регистрация</a> &nbsp;|&nbsp;
+    <a href="{{ url_for('login') }}">Войти</a>
+{% endblock %}
